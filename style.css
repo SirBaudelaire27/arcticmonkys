@@ -1,0 +1,55 @@
+    body{
+      background-color: #171717;
+      color: white;
+      font-family: Arial, sans-serif;
+    }
+    .container{
+      width: 900px;
+      margin: auto;
+      text-align: center;
+    }
+    .row{
+      display: flex;
+      margin: 25px;
+    }
+    .col{
+      position: relative;
+      width: 260px;
+      background-color: #d6c7a1;
+      color: #171717;
+      border-radius: 16px;
+      margin: 90px 10px 0;
+      padding: 70px 15px 25px;
+      box-sizing: border-box;
+    }
+    .col img{
+      position: absolute;
+      top: -60px;
+      left: 85px;
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+
+    }
+    .btn{
+      display: inline-block;
+      background-color: #171717;
+      color: white;
+      border-radius: 20px;
+      padding: 8px 18px;
+      text-decoration: none;
+    }
+    h2{
+      font-size: 32px;
+      letter-spacing: 2px;
+    }
+   .bandpic{
+      width: 650px;
+      height: 350px;
+      border-radius: 15px;
+      display: block;
+      margin: 25px auto 15px;
+    }
+   .music{
+      margin-bottom: 30px;
+    }
