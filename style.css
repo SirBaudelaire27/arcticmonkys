@@ -1,4 +1,4 @@
-    body{
+    .body{
       background-color: #171717;
       color: white;
       font-family: Arial, sans-serif;
@@ -39,7 +39,7 @@
       padding: 8px 18px;
       text-decoration: none;
     }
-    h2{
+    .h2{
       font-size: 32px;
       letter-spacing: 2px;
     }
